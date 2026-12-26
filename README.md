@@ -7,6 +7,9 @@ sdk: gradio  # 使用的 SDK
 sdk_version: "3.0"  # SDK 版本
 app_file: app.py  # 应用的主文件
 pinned: false
+license: other
+license_name: mitnc-1.0
+license_link: LICENSE
 ---
 
 # 通义千问：unofficial playground
@@ -32,4 +35,4 @@ pinned: false
 
 ## 许可证
 
-[MIT License](LICENSE)
+[MITNC-1.0](LICENSE)
